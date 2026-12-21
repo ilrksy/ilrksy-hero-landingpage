@@ -17,6 +17,23 @@ A single-screen hero study that sets large serif type over a looping video. The 
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![Velorah](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Open the scene in landscape and let the remote background load.
+2. Select View full scene to inspect the uncropped composition.
+3. Press Escape to return, then compare the heading at phone width.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
