@@ -4,7 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Velorah — Where Dreams Rise Through the Silence</title>
-  </head>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <meta name="theme-color" content="#073549">
+  <meta name="description" content="A single-screen hero study that sets large serif type over a looping video. The page tests how much of a moving image can stay visible while the headline remains legible.">
+  <style>
+    /* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #e0f7fe;outline-offset:3px;box-shadow:0 0 0 4px #073549}
+    ::selection {background:#073549;color:#e0f7fe}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    nav,.hero-copy {text-shadow:0 2px 16px #00182780} .hero-copy p{color:#eff9fb;max-width:52ch;line-height:1.65} .hero-copy h1{text-wrap:balance;letter-spacing:-.035em} .hero-copy em{color:#d3e8f0} @media(max-width:480px){nav{padding:20px!important} .hero-copy{padding-block:12svh 10svh}}
+  </style>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
